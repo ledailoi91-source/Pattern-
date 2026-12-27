@@ -5252,5 +5252,11 @@ board.onpointerup=e=>{const moved=job&&gestureDragged;if(moved){cancelAnimationF
  up(e);if(moved){persistStore();renderDraft();renderBar()}job=null};
 })();
 </script>
+<style>
+/* Thanh trên cao cố định: thanh tác vụ hiện ra không đẩy lưới */
+#editor>header{box-sizing:border-box!important;height:calc(48px + env(safe-area-inset-top,0px))!important;min-height:calc(48px + env(safe-area-inset-top,0px))!important;max-height:calc(48px + env(safe-area-inset-top,0px));flex:none!important;padding-top:env(safe-area-inset-top,0px)!important;padding-bottom:0!important;align-items:center;overflow:hidden}
+#editor>header #bar:not([hidden]){box-sizing:border-box;height:38px!important;min-height:0!important;max-height:38px;margin-top:0;margin-bottom:0;align-items:center;overflow-y:hidden}
+#editor>header #bar input{height:28px;min-height:0}
+</style>
 </body>
 </html>
